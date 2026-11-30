@@ -62,8 +62,8 @@ h1,h2,h3,h4{ color:var(--ink); }
 .h1{ margin:0; font-size:52px; line-height:1.12; font-weight:600; letter-spacing:-0.025em; }
 .h2{ margin:0; font-size:36px; line-height:1.2; font-weight:600; letter-spacing:-0.02em; max-width:780px; }
 .lede{ margin:0; font-size:21px; line-height:1.6; color:var(--muted); }
-.body p, p.body{ margin:0; font-size:20px; line-height:1.65; color:var(--muted); max-width:720px; }
-.body ul{ margin:0; padding-left:24px; color:var(--muted); font-size:20px; line-height:1.65; max-width:720px; }
+.body p, p.body{ margin:0; font-size:20px; line-height:1.65; color:var(--muted); }
+.body ul{ margin:0; padding-left:24px; color:var(--muted); font-size:20px; line-height:1.65; }
 .body strong{ color:var(--ink); }
 @media (max-width:760px){ .h1{ font-size:38px; } .h2{ font-size:28px; } body{ font-size:18px; } .body p, .body ul{ font-size:18px; } }
 
